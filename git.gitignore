@@ -1,0 +1,6 @@
+/target
+/test-output
+/testng-reports.*
+*.xml
+*.log
+
