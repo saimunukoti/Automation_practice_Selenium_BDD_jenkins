@@ -1,6 +1,9 @@
 /target
-/test-output
-/testng-reports.*
-*.xml
+/bin
+/.settings
+/.classpath
+/.project
 *.log
-
+*.tmp
+test-output
+extent-reports
